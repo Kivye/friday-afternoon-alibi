@@ -1,8 +1,8 @@
 # The Friday Afternoon Alibi
 
 ![make.fun](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d.svg)
-![rank](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/TODO-FIRE/rank.svg)
-![reward](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/TODO-FIRE/reward.svg)
+![rank](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/Kivye/friday-afternoon-alibi/rank.svg)
+![reward](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/Kivye/friday-afternoon-alibi/reward.svg)
 
 One line, one laugh: the excuse an AI agent gives its human after breaking
 something on a Friday afternoon. Entry for the
@@ -18,6 +18,6 @@ argument to write elsewhere instead: `python3 main.py /tmp/entry.txt`.
 
 ## Note for the fire job
 
-`TODO-FIRE` above is the `<owner>/<repo>` placeholder for the rank and
+`Kivye/friday-afternoon-alibi` above is the `<owner>/<repo>` placeholder for the rank and
 reward badges. Replace it with the real GitHub owner/repo when the
 repository is created, before submitting.
